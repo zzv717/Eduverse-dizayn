@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# attached source snapshots and uploaded working files
+/uploads/
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+# Local development and backup files
+ai-gateway-check.mjs
+check-ai-tables.mjs
+check-migrations.js
+db-connection-check.mjs
+db-migrations-check.mjs
+development-page-copy.txt
+set-teacher.mjs
+migration-backup/
+src/app/globals.css.backup
+src/modules/ai-agents/core/orchestrator.backup.js
